@@ -1,0 +1,39 @@
+body{
+    background-color:#dddddd;
+} /* 1 */
+
+h1{
+    color:green;
+} /* 2 */
+
+p{
+    color:black;
+} /* 3 */
+
+img{
+    width:200px;
+} /* 4 */
+
+button{
+    background-color:pink;
+} /* 5 */
+
+.box{
+    border:2px solid black;
+} /* 6 */
+
+#judul{
+    font-family:Arial;
+} /* 7 */
+
+ul li{
+    color:blue;
+} /* 8 */
+
+a:hover{
+    color:red;
+} /* 9 */
+
+input{
+    border:2px solid purple;
+} /* 10 */
